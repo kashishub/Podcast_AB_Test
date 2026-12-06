@@ -1,0 +1,5 @@
+Step,Dataset,Rows_Before,Rows_After,Rows_Removed,Action
+Remove duplicate user-days,Activity,19741,19663,78,Kept one record per user per date
+Remove orphan records,Activity,19663,19643,20,Removed activity for users outside the experiment
+Remove impossible podcast minutes,Activity,19643,19631,12,Removed records exceeding 1440 minutes per day
+Standardize region names,Users,2000,2000,0,Applied uppercase and whitespace trimming
